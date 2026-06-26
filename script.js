@@ -64,7 +64,7 @@ window.addEventListener('scroll', () => {
     sections.forEach(section => {
         const sectionTop = section.getBoundingClientRect().top;
         const sectionBottom = section.getBoundingClientRect().bottom;
-        
+
         if (sectionTop < window.innerHeight && sectionBottom > 0) {
             section.style.opacity = '1';
         }
@@ -77,13 +77,13 @@ const navbar = document.querySelector('.navbar');
 
 window.addEventListener('scroll', () => {
     let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-    
+
     if (scrollTop > 100) {
         navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
     } else {
         navbar.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
     }
-    
+
     lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
 });
 
@@ -92,7 +92,7 @@ document.querySelectorAll('.feature-card, .detail-card, .benefit').forEach(card 
     card.addEventListener('mouseenter', function() {
         this.style.transform = 'translateY(-10px)';
     });
-    
+
     card.addEventListener('mouseleave', function() {
         this.style.transform = 'translateY(0)';
     });
@@ -108,33 +108,15 @@ const contactForm = document.getElementById('contactForm');
 if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        
+
         const name = document.getElementById('name').value;
         const email = document.getElementById('email').value;
         const phone = document.getElementById('phone').value;
         const message = document.getElementById('message').value;
-        
+
         // Show success message
         alert('Thank you for your message! We will get back to you soon.');
-        
-        // Reset form
-        contactForm.reset();
-    });
-}
-// Contact Form Handler
-const contactForm = document.getElementById('contactForm');
-if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const phone = document.getElementById('phone').value;
-        const message = document.getElementById('message').value;
-        
-        // Show success message
-        alert('Thank you for your message! We will get back to you soon.');
-        
+
         // Reset form
         contactForm.reset();
     });
